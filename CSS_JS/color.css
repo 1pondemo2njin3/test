@@ -3,16 +3,16 @@
 
 /* 画面幅に応じての設定 */
 @media screen and (max-width: 774px) {
-    body{max-width: 640px;} #floatingBanner{max-width: 640px;}}
+    body, #floatingBanner{max-width: 640px;}}
 
 @media screen and (min-width: 775px) {
-    body{max-width: 760px;} #floatingBanner{max-width: 760px;}}
+    body, #floatingBanner{max-width: 760px;}}
 
 @media screen and (min-width: 990px) {
-    body{max-width: 975px;} #floatingBanner{max-width: 975px;}}
+    body, #floatingBanner{max-width: 975px;}}
 
 @media screen and (min-width: 1220px) {
-    body{max-width: 1200px;} #floatingBanner{max-width: 1200px;}}
+    body, #floatingBanner{max-width: 1200px;}}
 
 
 
@@ -31,7 +31,7 @@ a   {text-decoration: none;} /* リンクの下線 */
 
 
 
-html body {width: 100%; height: 100%; margin: 0 auto;}
+html body {width: 100%; height: auto; margin: 0 auto;}
 
 header {
     display: flex; /* 横配列 */  
@@ -98,16 +98,17 @@ footer {
 .nav a{color: #fff;}   
 .nav ul {
     display: flex;
-    padding: 0;
+    height: 50px;
+    margin: 5px; padding: 0;
     border-radius: 10px;
     background-color: #8fcae6;
     list-style-type: none;
     text-align: center;  
     }
-  
+
 .nav li {
     width: auto; height: auto; 
-    margin: 5px; padding: 5px;
+    margin: 5px; padding: 8px 5px 0;
     border-radius: 5px;
     background-color: #5abae6;
     }
