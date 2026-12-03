@@ -1,140 +1,4 @@
 
-@charset "UTF-8";
-
-/* 画面幅に応じての設定 */
-@media screen and (max-width: 774px) {
-    body, #floatingBanner{max-width: 640px;}}
-
-@media screen and (min-width: 775px) {
-    body, #floatingBanner{max-width: 760px;}}
-
-@media screen and (min-width: 990px) {
-    body, #floatingBanner{max-width: 975px;}}
-
-@media screen and (min-width: 1220px) {
-    body, #floatingBanner{max-width: 1200px;}}
-
-
-
-img {    
-    max-width: 100%; height: auto;
-    margin: 0px auto; padding: 0px;
-    border-radius: 10px;
-    display: block;}
-
-h1  {margin: 0;} /*余白を無くす*/
-h1 img {margin: 5px;}
-h2  {margin: 0px 5px;}
-
-p   {margin: 5px; font-size: 20px; color: #583D3E;}
-a   {text-decoration: none;} /* リンクの下線 */
-
-
-
-html body {width: 100%; height: auto; margin: 0 auto;}
-
-header {
-    display: flex; /* 横配列 */  
-    width: 100%; min-width: 640px;
-    height: 60px;
-    margin: 0 auto 5px;
-    border-radius: 0 0 10px 10px; /* 角丸 */
-    background-color: #5abae6;
-    }
-  
-footer {
-    width: 100%; min-width: 640px;
-    height: auto;
-    margin: 5px auto 0px;
-    margin-top:auto;
-    border-radius: 10px 10px 0 0;
-    justify-content: space-between;
-    text-align:center; color: #fff;
-    background-color: #5abae6;
-    }
-
-
-/* フローティング バナー */
-.floating-banner {
-    display: flex; /* 横配列 */
-    width: 100%; min-width: 640px;
-    height: 60px;
-    border-radius: 0 0 10px 10px;  
-    justify-content: space-between;
-    pointer-events: none;  
-    background: #5abae6;
-    color: #fff;
-    position: fixed; /*画面上に固定*/
-    top: 0px;  
-    opacity: 0; /* 初期状態を非表示(透明度) */
-    transform: translateY(-100%);
-    transition: opacity 0.4s ease, transform 0.4s ease, bottom 0.3s ease;
-    z-index: 10;
-    }
-  
-.floating-banner.is-visible {
-    pointer-events: auto;
-    opacity: 1;  
-    transform: translateY(0);
-    }
-  
-/*閉じる表示*/
-.floating-banner__close {
-    width: auto; height: 20px;
-    margin: 25px 5px; padding: 5px;
-    border-radius: 5px;
-    background-color: #8fcae6;
-    font-size: 12px;
-    cursor: pointer;
-    opacity: 1;
-    }
-  
-.floating-banner__close:hover {opacity: 1;}  
-.floating-banner_nav {display: flex;}
-
-
-/* ナビゲーション */
-.nav{margin-left: auto;}
-.nav a{color: #fff;}   
-.nav ul {
-    display: flex;
-    height: 50px;
-    margin: 5px; padding: 0;
-    border-radius: 10px;
-    background-color: #8fcae6;
-    list-style-type: none;
-    text-align: center;  
-    }
-
-.nav li {
-    width: auto; height: auto; 
-    margin: 5px; padding: 8px 5px 0;
-    border-radius: 5px;
-    background-color: #5abae6;
-    }
-  
-
-
-/* 各 コンテナー */
-#container_all {
-    display:flex;
-    flex-direction:column; /* 子要素を上から下に縦に並べる */
-    min-height:100vh; /* 表示領域 100%を下回らない*/
-
-    width: 100%; min-width: 640px;
-    margin: 0 auto; /* 中央寄せ */
-    color: #494541; /* 文字色 */
-    }
-
-
-
-main {
-    width: 100%; min-width: 640px; height: auto;
-    margin: 0px auto 5px;
-    border-radius: 5px;
-    background-color: #d5f7ff;    
-    }
-
 
 
 #color_palette {
@@ -178,13 +42,11 @@ main {
 
 /* color.js */
 .palette {
-    margin: 0px; padding: 10px;
+    width: 100%; min-width: 640px;
+    margin: 0px auto; padding: 10px; gap: 7px;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
-    gap: 7px;
     }
-
-
 
 .color-box {
     position: relative;
@@ -207,15 +69,12 @@ main {
     background: #ffffff80;   
     }
 
-
-
-#container_color_picker {
+.container_color_picker {
     display: inline-block; /* インライン要素<a><p><span>を ブロック */
-    width: auto; height: auto;
-    margin: 10px; padding: 10px;
-    font-weight: 700;
+    width: 125px; height: auto;
+    margin: 5px; padding: 10px;
     border-radius: 10px;
-    background: #5ABAE6;   
+    background: #d5f7ff;   
     }
 
 .color-box_P {
@@ -230,5 +89,3 @@ main {
 button {
     width: auto; height: auto;
     cursor: pointer;}
-
-

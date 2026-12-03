@@ -1,0 +1,38 @@
+
+/* フローティング バナー */  
+.floating-banner {
+    display: flex; /* 横配列 */
+    width: 100%; min-width: 640px;
+    height: 60px;
+    border-radius: 0 0 10px 10px;  
+    justify-content: space-between;
+    pointer-events: none;  
+    background: #64C3C1;
+    color: #fff;
+    position: fixed; /*画面上に固定*/
+    top: 0px;
+    opacity: 0; /* 初期状態を非表示(透明度) */
+    transform: translateY(-100%);
+    transition: opacity 0.4s ease, transform 0.4s ease, bottom 0.3s ease;
+    z-index: 10; /* 表示の奥行*/
+    }
+
+.floating-banner.is-visible {
+    pointer-events: auto;
+    opacity: 1;  
+    transform: translateY(0);
+    }
+
+/*閉じる表示*/
+.floating-banner_close {
+    width: auto; height: 30px;
+    margin: 25px 5px; padding: 5px;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    cursor: pointer;
+    opacity: 1;
+    }
+
+.floating-banner_close:hover {opacity: 1;}
+.nav_close {margin: 23px 0 0 0;}
