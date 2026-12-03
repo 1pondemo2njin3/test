@@ -9,37 +9,35 @@
     <meta name="description" content="各 商品ページ" /> <!-- ページの説明 -->
     <meta name="format-detection" content="telephone=no">
 
+    <link rel="stylesheet" href="CSS_JS/style.css">
     <link rel="stylesheet" href="CSS_JS/button.css">
-    <link rel="stylesheet" href="CSS_JS/item.css">
-    <script src="CSS_JS/scroll.js" defer></script>
-    <script src="CSS_JS/screen_lock.js" defer></script>
-    
+    <script src="CSS_JS/scroll.js" defer></script>  
 </head>
 
 <body>
 
-<div id="container_all">
+<div class="container_all">
 
-    <header>
-        <h1>
+    <header class="header_2">
+        <h1 class="site_title">
             <a href="test.html">
             <img src="Images/00_s.jpg" alt="ロゴマーク"></a>
         </h1>  
 
-        <nav class="nav">
-            <ul>
-            <li><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
-            <li><a href="next_01.html">メニュー</a></li>
-            <li><a>カテゴリ3</a></li>
-            <li><a>カテゴリ4</a></li>
-            <li><a href="color.html">パレット</a></li>
+        <nav class="nav_header">
+            <ul class="ul_header">
+            <li class="li_header_2"><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
+            <li class="li_header_2"><a href="next_01.html">メニュー</a></li>
+            <li class="li_header_2"><a>カテゴリ3</a></li>
+            <li class="li_header_2"><a>カテゴリ4</a></li>
+            <li class="li_header_2"><a href="color.html">パレット</a></li>
             </ul>
         </nav> 
     </header>
 
     
-    <div id="container_main">
-        <aside id="sub_menu">
+    <div class="container_main">
+        <aside class="sub_menu">
             <button class="button-01" onclick="location.href='next_01.html';">
             <span>詳しく見る</span></button>
             <button class="button-02" onclick="location.href='next_01.html';">
@@ -58,9 +56,8 @@
             <button class="button-10" disabled><span>発見！</span></button>
         </aside>
 
-        <main>
-            
-            <article class="content_item_1">
+        <main>          
+            <article class="content_item_01_1">
                 <div><img src="Images/AI_m/01_01_l.jpg" alt=""/></div>
                 <div class="box_item_1">
                 <p>【説明】<br>
@@ -76,7 +73,7 @@
             </article>
             
             <div id="item_1-2"></div>
-            <article class="content_item_1">
+            <article class="content_item_01_1">
                 <div><img src="Images/AI_m/01_02_l.jpg" alt=""/></div>
                 <div class="box_item_1">
                 <p>【説明】<br>
@@ -89,7 +86,7 @@
             </article>
 
             <div id="item_1-3"></div>
-            <article class="content_item_1">
+            <article class="content_item_01_1">
                 <div><img src="Images/AI_m/01_03_l.jpg" alt=""/></div>
                 <div class="box_item_1">
                 <p>【説明】<br>
@@ -101,7 +98,7 @@
             </article>
 
             <div id="item_1-4"></div>
-            <article class="content_item_1">
+            <article class="content_item_01_1">
                 <div><img src="Images/AI_m/01_04_l.jpg" alt=""/></div>
                 <div class="box_item_1">
                 <p>【説明】<br>
@@ -113,7 +110,7 @@
             </article>
 
             <div id="item_1-5"></div>
-            <article class="content_item_1">
+            <article class="content_item_01_1">
                 <div><img src="Images/AI_m/01_05_l.jpg" alt=""/></div>
                 <div class="box_item_1">
                 <p>【説明】<br>
@@ -127,11 +124,10 @@
                 <span class="label-default">上に戻る</span>
                 <span class="label-hover">戻る</span>
             </button>
-
         </main>
 
 
-        <aside id="topic">
+        <aside class="topic">
             <div class="topic_item">
             <p style="text-align:center">予備スペース</p>
             <button class="color-btn color_F8DB55"
@@ -159,16 +155,14 @@
             <button class="color-btn color_AF7E51" disabled>AF7E51</button>
             </div>
         </aside>
-
     </div>
 
 
-    <footer>
+    <footer class="footer_2">
         <p>このページはテストページであり <br>情報は提供していません<br>
            This page is a test page <br>and does not provide any information.</p>
     </footer>
-
-
+</div>
 
 </body>
 </html>

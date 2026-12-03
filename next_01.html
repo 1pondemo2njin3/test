@@ -9,71 +9,65 @@
     <meta name="description" content="商品ページ" /> <!-- ページの説明 -->
     <meta name="format-detection" content="telephone=no">
 
-    <link rel="stylesheet" href="CSS_JS/button.css">
-    <link rel="stylesheet" href="CSS_JS/slider.css">
     <link rel="stylesheet" href="CSS_JS/loading.css">
-    <link rel="stylesheet" href="CSS_JS/top+next.css">    
-    <script src="CSS_JS/scroll.js" defer></script>
-    <script src="CSS_JS/floatingBanner.js" defer></script>
-    <script src="CSS_JS/slider.js" defer></script>
-    <script src="CSS_JS/loading.js" defer></script>
-    <script src="CSS_JS/screen_lock.js" defer></script>
-    
+    <link rel="stylesheet" href="CSS_JS/style.css">  
+    <link rel="stylesheet" href="CSS_JS/button.css">
+    <link rel="stylesheet" href="CSS_JS/floating-banner_2.css">    
+    <link rel="stylesheet" href="CSS_JS/slider.css">
+
     <!-- Swiper CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
-    <!-- Swiper JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 </head>
 
 <body>
 
-<div id="container_all">
+<div class="container_all">
 
     <div id="load">
         <div>L</div> <div>o</div> <div>a</div> <div>d</div>
         <div>ing</div>
     </div>
     
-    <header>
-        <h1>
+    <header class="header_2">
+        <h1 class="site_title">
             <a href="https://1pondemo2njin3.github.io/test/top.html">
             <img src="Images/00_s.jpg" alt="トップページへ"></a>
         </h1>  
 
-        <nav class="nav">
-            <ul>
-            <li><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
-            <li><a>カテゴリ2</a></li>
-            <li><a>カテゴリ3</a></li>
-            <li><a>カテゴリ4</a></li>
-            <li><a href="https://1pondemo2njin3.github.io/test/color.html">パレット</a></li>
+        <nav class="nav_header">
+            <ul class="ul_header">
+            <li class="li_header_2"><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
+            <li class="li_header_2"><a>カテゴリ2</a></li>
+            <li class="li_header_2"><a>カテゴリ3</a></li>
+            <li class="li_header_2"><a>カテゴリ4</a></li>
+            <li class="li_header_2"><a href="https://1pondemo2njin3.github.io/test/color.html">パレット</a></li>
             </ul>
         </nav> 
     </header>
 
     <div class="floating-banner" id="floatingBanner">
-        <h1>
+        <h1 class="site_title">
             <a href="https://1pondemo2njin3.github.io/test/top.html">
             <img src="Images/00_s.jpg" alt="トップページへ"></a>
         </h1>
-            
-        <div class="floating-banner_nav">
-        <nav class="nav">
-            <ul>
-            <li><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
-            <li><a>カテゴリ2</a></li>
-            <li><a>カテゴリ3</a></li>
-            <li><a>カテゴリ4</a></li>
-            <li><a href="https://1pondemo2njin3.github.io/test/color.html">パレット</a></li>
+
+        <nav class="nav_header">
+            <ul class="ul_header">
+            <li class="li_header_2"><a href="https://1pondemo2njin3.github.io/test/top.html">トップ</a></li>
+            <li class="li_header_2"><a>カテゴリ2</a></li>
+            <li class="li_header_2"><a>カテゴリ3</a></li>
+            <li class="li_header_2"><a>カテゴリ4</a></li>
+            <li class="li_header_2"><a href="https://1pondemo2njin3.github.io/test/color.html">パレット</a></li>
             </ul>
         </nav>
-        <span class="floating-banner__close" id="bannerClose">閉</span>
-        </div>
 
+        <div class="nav_close">   
+        <span class="floating-banner_close" id="bannerClose">閉</span>
+        </div>
     </div>
 
 
-    <section id="top_space">
+    <section class="top_space">
         <div class="swiper">
         <div class="swiper-wrapper">
             <div class="swiper-slide"><img src="Images/AI_m/01_00_m.jpg" alt=""></div>
@@ -96,8 +90,8 @@
         </div>
     </section>
 
-    <div id="container_main">
-        <aside id="sub_menu">
+    <div class="container_main">
+        <aside class="sub_menu">
             <button class="button-01" disabled><span>詳しく見る</span></button> <!-- disabled 非クリック -->
             <button class="button-02" disabled><span>もっと見る</span></button>
             <button class="button-03" disabled><span>今すぐ試す</span></button>
@@ -289,15 +283,14 @@
             </article>
             <article class="content_item_sub"></article>
 
-        <button id="scroll-to-top" class="button-06_2">
-            <span class="label-default">上に戻る</span>
-            <span class="label-hover">戻る</span>
-        </button>
-
+            <button id="scroll-to-top" class="button-06_2">
+                <span class="label-default">上に戻る</span>
+                <span class="label-hover">戻る</span>
+            </button>
         </main>
 
 
-        <aside id="topic">
+        <aside class="topic">
             <div class="topic_item">
             <p style="text-align:center">予備スペース</p>
             <button class="color-btn color_F8DB55"
@@ -328,11 +321,19 @@
     </div>
 
 
-    <footer>
+    <footer class="footer_2">
         <p>このページはテストページであり <br>情報は提供していません<br>
            This page is a test page <br>and does not provide any information.</p>
     </footer>
 
+
+    <script src="CSS_JS/loading.js" defer></script>
+    <script src="CSS_JS/floatingBanner.js" defer></script>
+    <script src="CSS_JS/slider.js" defer></script>
+    <script src="CSS_JS/scroll.js" defer></script>
+
+    <!-- Swiper JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 </div>
 
 </body>
