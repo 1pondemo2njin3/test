@@ -8,21 +8,21 @@
 
 
 /* 画面幅が ~px以下のとき 指定カラムを非表示 */
-@media (max-width: 774px)   {.sub_menu {display: none;}}
+@media (max-width: 767px)   {.sub_menu {display: none;}}
 @media (max-width: 1219px)  {.topic {display: none;}}
 
 /* 画面幅に応じての設定 */
-@media screen and (max-width: 774px) {
+@media screen and (max-width: 767px) {
     body, #floatingBanner{max-width: 640px;}}
 
-@media screen and (min-width: 775px) {
-    body, #floatingBanner{max-width: 760px;}}
+@media screen and (min-width: 768px) and (max-width: 989px) {
+    body, #floatingBanner{max-width: 780px;}}
 
-@media screen and (min-width: 990px) {
+@media screen and (min-width: 990px) and (max-width: 1219px) {
     body, #floatingBanner{max-width: 975px;}}
 
 @media screen and (min-width: 1220px) {
-    body, #floatingBanner{max-width: 1200px;}}
+    body, #floatingBanner{max-width: 1220px;}}
 
 
 
@@ -36,9 +36,9 @@ img {
 p   {margin: 0px 5px;}
 
 a         {text-decoration: none;} /* リンクの下線 */
-a:link    { color: #00B5BE;}   /* 通常のリンク */
-a:visited { color: #75358C;} /* 訪問済み */
-a:hover   { color: #b03d81;}    /* マウスオーバー */
+a:link    { color: inherit;}   /* 通常のリンク (inherit = 色なし) */
+a:visited { color: inherit;} /* 訪問済み */
+a:hover   { color: rgba(255, 255, 255, 0.8);}    /* マウスオーバー */
 /* a:active  { color: ;} クリック中 */
 
 
@@ -48,12 +48,15 @@ header {
     height: 60px;
     margin-bottom: 5px;
     border-radius: 0 0 10px 10px; /* 角丸 */
+    color: #fff;
     }
 
 .site_title img {margin: 5px;}
+
 .header_1, .footer_1, .li_header_1 {background-color: #5abae6}
 .header_2, .footer_2, .li_header_2 {background-color: #64C3C1}
 .header_3, .footer_3, .li_header_3 {background-color: #D85081}
+
 
 footer {
     width: 100%; height: auto;
@@ -77,8 +80,7 @@ nav ul {
 
 nav li {
     margin: 5px; padding: 8px 5px 0;
-    border-radius: 5px;
-    color: #fff;
+    border-radius: 5px;  
     }
 
 
@@ -124,12 +126,25 @@ main {
     display: flex;
     flex-wrap: wrap; /* 画面が狭い場合は折り返して表示 */
     min-width: 640px; max-width: 855px;
+    margin: 0 auto;
     gap: 5px; /* 間の幅 */
     border-radius: 10px;
     order: 2;
     }
 
 #scroll-to-top {margin-left: auto;}
+
+article img {margin: 0 0 -5px 0;}
+
+.content_item_1-1 p,
+.content_item_1-2 p,
+.content_item_1-3 p,
+.content_item_1-4 p {
+    margin: 5px 15px 0px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.4);
+    text-align:center; 
+    }
 
 /* 仕切り用 */
 .content_item_0:hover {opacity: 0.7;}
@@ -145,8 +160,8 @@ main {
     }
 
 .content_item_0 {
-    max-width: 48%;
-    margin: auto; padding: 5px;
+    max-width: 49%;
+    margin: 0 auto; padding: 5px;
     border-radius: 10px;    
     background-color: #a8eed7;
     font-size: 15px;
@@ -156,20 +171,23 @@ main {
     max-width: 210px;
     padding: 5px;
     border-radius: 10px 10px 30px 10px;
-    background-color: #a8eed7;    
+    background-color: #a8eed7;
+    color: #00B5BE;
     }
 
 .content_item_test_2 {
     padding: 5px 12px;
     border-radius: 10px 10px 30px 10px;
     background-color: #d2e9e1;
-    }
+    color: #00B5BE;
+}
 
 .content_item_test_3 {
     padding: 5px 20px;
     border-radius: 10px 10px 30px 10px;
     background-color: #8dd4bd;
-    }
+    color: #00B5BE;
+}
 
 .content_item_1-1 {
     padding: 5px;
@@ -205,7 +223,7 @@ main {
 
 .content_item_01_1 {
     display: flex; 
-    width: 100%; max-width: 845px;
+    width: 100%; gap: 5px;
     margin: 0 auto; padding: 5px;
     border-radius: 10px;
     background-color: #a8eed7;
@@ -213,7 +231,7 @@ main {
 
 .content_item_01_2 {
     display: flex; 
-    width: 100%; max-width: 845px;
+    width: 100%; gap: 5px;
     margin: 0 auto; padding: 5px;
     border-radius: 10px;
     background-color: #FFDEF9;
@@ -221,7 +239,7 @@ main {
 
 .content_item_01_3 {
     display: flex; 
-    width: 100%; max-width: 845px;
+    width: 100%; gap: 5px;
     margin: 0 auto; padding: 5px;
     border-radius: 10px;
     background-color: #C8D8EB;
@@ -229,39 +247,39 @@ main {
 
 .content_item_01_4 {
     display: flex; 
-    width: 100%; max-width: 845px;
+    width: 100%; gap: 5px;
     margin: 0 auto; padding: 5px;
     border-radius: 10px;
     background-color: #FFDA93;
     }
 
 .box_item_1 {
-    width: 430px;
-    margin-left: 5px; padding: 5px;
+    width: 450px;
+    margin-left: auto; padding: 5px;
     border-radius: 10px;
     color: #1C7763;
     background-color: #ffffff;
     }
 
 .box_item_2 {
-    width: 430px;
-    margin-left: 5px; padding: 5px;
+    width: 450px;
+    margin-left: auto; padding: 5px;
     border-radius: 10px;
     color: #E73472;
     background-color: #ffffff;
     }
 
 .box_item_3 {
-    width: 430px;
-    margin-left: 5px; padding: 5px;
+    width: 450px;
+    margin-left: auto; padding: 5px;
     border-radius: 10px;
     color: #3376D2;
     background-color: #ffffff;
     }
 
 .box_item_4 {
-    width: 430px;
-    margin-left: 5px; padding: 5px;
+    width: 450px;
+    margin-left: auto; padding: 5px;
     border-radius: 10px;
     color: #F57D38;
     background-color: #ffffff;
@@ -272,6 +290,7 @@ main {
     margin-left: 5px;
     border-radius: 10px 0 0 10px;
     background-color: #d5f7ff;
+    color: #5abae6;
     order: 3;
     }
 
